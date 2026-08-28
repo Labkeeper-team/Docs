@@ -1,0 +1,11 @@
+{
+  "name": "labkeeper-docs",
+  "private": true,
+  "description": "Документация Labkeeper.io на Diplodoc",
+  "scripts": {
+    "build": "yfm -i ./docs -o ./_site -c ./docs/.yfm"
+  },
+  "devDependencies": {
+    "@diplodoc/cli": "^5.57.1"
+  }
+}

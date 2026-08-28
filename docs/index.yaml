@@ -1,0 +1,17 @@
+title: Labkeeper.io
+description: Онлайн-редактор markdown-документов с языком для точных вычислений и удобной отрисовкой формул.
+meta:
+  title: Labkeeper.io — документация
+links:
+  - title: Описание
+    description: Возможности редактора и зачем он нужен.
+    href: overview.md
+  - title: Концепции
+    description: Типы документов, сегменты и файлы проекта.
+    href: concepts/document-types.md
+  - title: Примеры
+    description: Готовые сценарии вычислений, погрешностей и формул.
+    href: examples.md
+  - title: Вычислительный язык
+    description: Синтаксис, массивы, округление и справочник функций.
+    href: language/syntax.md

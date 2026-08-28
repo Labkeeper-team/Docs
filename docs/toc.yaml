@@ -1,0 +1,40 @@
+title: Labkeeper.io
+href: index.yaml
+items:
+  - name: Описание
+    href: overview.md
+  - name: Концепции
+    expanded: true
+    items:
+      - name: Типы документов
+        href: concepts/document-types.md
+      - name: Сегменты
+        href: concepts/segments.md
+      - name: Файлы
+        href: concepts/files.md
+  - name: Примеры
+    href: examples.md
+  - name: Вычислительный язык
+    expanded: true
+    items:
+      - name: Синтаксис
+        href: language/syntax.md
+      - name: Массивы
+        href: language/arrays.md
+      - name: Округление
+        href: language/rounding.md
+      - name: Функции
+        expanded: true
+        items:
+          - name: Примитивные
+            href: language/functions/primitive.md
+          - name: Ввод и вывод
+            href: language/functions/io.md
+          - name: Прорисовка
+            href: language/functions/plot.md
+          - name: Математика
+            href: language/functions/math.md
+          - name: Функции массивов
+            href: language/functions/arrays.md
+          - name: Прочее
+            href: language/functions/misc.md

@@ -1,3 +1,12 @@
-# [Labkeeper.io](https://labkeeper.io) wiki
+# Документация Labkeeper.io
 
-Proceed [here](https://github.com/Labkeeper-team/Wiki/wiki)
+Вики [Labkeeper.io](https://labkeeper.io) в формате [Diplodoc](https://diplodoc.com/). Исходники лежат в папке `docs`.
+
+## Сборка статики
+
+```bash
+npm ci
+npm run build
+```
+
+Готовая документация появится в папке `_site`. Её можно копировать куда угодно.

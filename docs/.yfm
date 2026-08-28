@@ -1,0 +1,8 @@
+lang: ru
+langs:
+  - ru
+allowHTML: true
+search:
+  provider: local
+  tolerance: 2
+  confidense: phrased
