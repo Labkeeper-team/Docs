@@ -3,9 +3,10 @@
   "private": true,
   "description": "Документация Labkeeper.io на Diplodoc",
   "scripts": {
-    "build": "yfm -i ./docs -o ./_site -c ./docs/.yfm"
+    "build": "yfm -i ./docs -o ./_site -c ./docs/.yfm && node scripts/copy-katex-fonts.mjs"
   },
   "devDependencies": {
-    "@diplodoc/cli": "^5.57.1"
+    "@diplodoc/cli": "^5.57.1",
+    "katex": "0.16.9"
   }
 }
